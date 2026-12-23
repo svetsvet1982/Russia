@@ -14,3 +14,4 @@
 ## 대본
 
 - [S1E01 Первый день (첫 출근)](episodes/s1e01_pervyi_den.md)
+- [S1E02 Планёрка (편집회의)](episodes/s1e02_planyorka.md)
