@@ -4,9 +4,13 @@
 
 | 시즌 | 부제 | 수준 | 문서 |
 |---|---|---|---|
-| 1 | Позывные | B1→B2 | [dialogue_plan_s1.md](dialogue_plan_s1.md) |
+| 1 | Позывные | B1→B2 | [dialogue_plan_s1.md](dialogue_plan_s1.md) | 
 | 2 | Источники | B2 | [dialogue_plan_s2.md](dialogue_plan_s2.md) |
 | 3 | Дебаты | B2 | [dialogue_plan_s3.md](dialogue_plan_s3.md) |
 | 4 | Вброс | B2→C1 | [dialogue_plan_s4.md](dialogue_plan_s4.md) |
 | 5 | Рекламодатели | C1 | [dialogue_plan_s5.md](dialogue_plan_s5.md) |
 | 6 | Честь и достоинство | C1 | [dialogue_plan_s6.md](dialogue_plan_s6.md) |
+
+## 대본
+
+- [S1E01 Первый день (첫 출근)](episodes/s1e01_pervyi_den.md)
