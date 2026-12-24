@@ -10,10 +10,17 @@ VOW = set("аеиоуыэюяАЕИОУЫЭЮЯ")
 OK = {"Палыч", "Марина", "Тимур", "Тёма"}  # 이름 표기용 예외 없음: 대사 속 이름은 모두 강세 표기
 
 
+CLITIC = {"таки", "нибудь", "либо", "то", "ка"}  # 하이픈 뒤 소사: 강세 없이 써도 된다 (всё-таки, кто́-нибудь)
+NE_BYLO = re.compile(r"(?<![А-Яа-яЁё́])[Нн]е́\s+(было|были|был)(?![А-Яа-яЁё́])")  # не́ было: 강세는 не에
+
+
 def bad_words(line):
     line = re.sub(r"\*\([^)]*\)\*", "", line)
+    line = NE_BYLO.sub("не́", line)
     for w in WORD.findall(line):
-        for part in w.split("-"):
+        for i, part in enumerate(w.split("-")):
+            if i and part.lower() in CLITIC:
+                continue
             if not part or "́" in part or "ё" in part.lower():
                 continue
             if sum(ch in VOW for ch in part) >= 2 and part.upper() != part:
